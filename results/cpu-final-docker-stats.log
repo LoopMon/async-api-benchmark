@@ -1,0 +1,1172 @@
+2026-11-27T10:58:03-03:00
+tcc-benchmark-python-api-1,0.14%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,17.00%,31.42MiB / 512MiB,6.14%
+tcc-benchmark-postgres-1,0.02%,24.48MiB / 1GiB,2.39%
+2026-11-27T10:58:11-03:00
+tcc-benchmark-python-api-1,0.12%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,31.23MiB / 512MiB,6.10%
+tcc-benchmark-postgres-1,0.02%,24.48MiB / 1GiB,2.39%
+2026-11-27T10:58:18-03:00
+tcc-benchmark-python-api-1,25.88%,42.43MiB / 512MiB,8.29%
+tcc-benchmark-node-api-1,0.00%,30.73MiB / 512MiB,6.00%
+tcc-benchmark-postgres-1,0.02%,24.49MiB / 1GiB,2.39%
+2026-11-27T11:02:10-03:00
+tcc-benchmark-python-api-1,0.12%,42.18MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,16.24%,31.18MiB / 512MiB,6.09%
+tcc-benchmark-postgres-1,3.74%,24.94MiB / 1GiB,2.44%
+2026-11-27T11:02:18-03:00
+tcc-benchmark-python-api-1,0.13%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,31.24MiB / 512MiB,6.10%
+tcc-benchmark-postgres-1,0.00%,24.52MiB / 1GiB,2.39%
+2026-11-27T11:02:25-03:00
+tcc-benchmark-python-api-1,0.13%,42.2MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,30.74MiB / 512MiB,6.00%
+tcc-benchmark-postgres-1,3.63%,25.23MiB / 1GiB,2.46%
+2026-11-27T11:02:32-03:00
+tcc-benchmark-python-api-1,0.14%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,16.45%,31.25MiB / 512MiB,6.10%
+tcc-benchmark-postgres-1,0.00%,24.54MiB / 1GiB,2.40%
+2026-11-27T11:02:39-03:00
+tcc-benchmark-python-api-1,0.13%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,30.73MiB / 512MiB,6.00%
+tcc-benchmark-postgres-1,0.00%,24.52MiB / 1GiB,2.39%
+2026-11-27T11:02:47-03:00
+tcc-benchmark-python-api-1,26.79%,43.06MiB / 512MiB,8.41%
+tcc-benchmark-node-api-1,17.60%,31.61MiB / 512MiB,6.17%
+tcc-benchmark-postgres-1,0.00%,24.52MiB / 1GiB,2.39%
+2026-11-27T11:02:54-03:00
+tcc-benchmark-python-api-1,0.13%,42.32MiB / 512MiB,8.26%
+tcc-benchmark-node-api-1,0.00%,31.09MiB / 512MiB,6.07%
+tcc-benchmark-postgres-1,0.01%,24.53MiB / 1GiB,2.40%
+2026-11-27T11:03:01-03:00
+tcc-benchmark-python-api-1,0.13%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,30.73MiB / 512MiB,6.00%
+tcc-benchmark-postgres-1,0.00%,25.04MiB / 1GiB,2.45%
+2026-11-27T11:03:08-03:00
+tcc-benchmark-python-api-1,0.13%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.01%,31.43MiB / 512MiB,6.14%
+tcc-benchmark-postgres-1,0.00%,24.53MiB / 1GiB,2.40%
+2026-11-27T11:03:16-03:00
+tcc-benchmark-python-api-1,0.13%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,30.8MiB / 512MiB,6.02%
+tcc-benchmark-postgres-1,3.65%,24.7MiB / 1GiB,2.41%
+2026-11-27T11:03:23-03:00
+tcc-benchmark-python-api-1,0.13%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,16.43%,31.33MiB / 512MiB,6.12%
+tcc-benchmark-postgres-1,0.00%,24.53MiB / 1GiB,2.40%
+2026-11-27T11:03:30-03:00
+tcc-benchmark-python-api-1,0.12%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,30.74MiB / 512MiB,6.00%
+tcc-benchmark-postgres-1,0.00%,24.53MiB / 1GiB,2.40%
+2026-11-27T11:03:37-03:00
+tcc-benchmark-python-api-1,0.15%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,30.72MiB / 512MiB,6.00%
+tcc-benchmark-postgres-1,0.00%,24.79MiB / 1GiB,2.42%
+2026-11-27T11:03:44-03:00
+tcc-benchmark-python-api-1,102.09%,50.62MiB / 512MiB,9.89%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.98%,25.84MiB / 1GiB,2.52%
+2026-11-27T11:03:52-03:00
+tcc-benchmark-python-api-1,98.33%,56.19MiB / 512MiB,10.97%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.52MiB / 1GiB,2.39%
+2026-11-27T11:03:59-03:00
+tcc-benchmark-python-api-1,100.04%,42.23MiB / 512MiB,8.25%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.52MiB / 1GiB,2.39%
+2026-11-27T11:04:06-03:00
+tcc-benchmark-python-api-1,100.19%,42.18MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.27%,24.67MiB / 1GiB,2.41%
+2026-11-27T11:04:13-03:00
+tcc-benchmark-python-api-1,99.92%,42.18MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.53MiB / 1GiB,2.40%
+2026-11-27T11:04:21-03:00
+tcc-benchmark-python-api-1,100.53%,53.77MiB / 512MiB,10.50%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.53MiB / 1GiB,2.40%
+2026-11-27T11:04:28-03:00
+tcc-benchmark-python-api-1,103.65%,53.78MiB / 512MiB,10.50%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.53MiB / 1GiB,2.40%
+2026-11-27T11:04:35-03:00
+tcc-benchmark-python-api-1,97.16%,42.53MiB / 512MiB,8.31%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.52MiB / 1GiB,2.39%
+2026-11-27T11:04:41-03:00
+tcc-benchmark-python-api-1,98.95%,42.45MiB / 512MiB,8.29%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.40%,24.65MiB / 1GiB,2.41%
+2026-11-27T11:04:48-03:00
+tcc-benchmark-python-api-1,98.15%,42.46MiB / 512MiB,8.29%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.77MiB / 1GiB,2.42%
+2026-11-27T11:04:54-03:00
+tcc-benchmark-python-api-1,100.19%,42.24MiB / 512MiB,8.25%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.01%,24.53MiB / 1GiB,2.40%
+2026-11-27T11:05:01-03:00
+tcc-benchmark-python-api-1,100.03%,42.29MiB / 512MiB,8.26%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.52MiB / 1GiB,2.39%
+2026-11-27T11:05:07-03:00
+tcc-benchmark-python-api-1,99.79%,42.2MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,1.65%,24.82MiB / 1GiB,2.42%
+2026-11-27T11:05:14-03:00
+tcc-benchmark-python-api-1,99.79%,42.18MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.54MiB / 1GiB,2.40%
+2026-11-27T11:05:22-03:00
+tcc-benchmark-python-api-1,99.62%,42.18MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.92%,24.93MiB / 1GiB,2.43%
+2026-11-27T11:05:28-03:00
+tcc-benchmark-python-api-1,99.86%,42.2MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.53MiB / 1GiB,2.40%
+2026-11-27T11:05:35-03:00
+tcc-benchmark-python-api-1,99.65%,42.52MiB / 512MiB,8.30%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.52MiB / 1GiB,2.39%
+2026-11-27T11:05:42-03:00
+tcc-benchmark-python-api-1,100.02%,42.19MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.81%,24.61MiB / 1GiB,2.40%
+2026-11-27T11:05:50-03:00
+tcc-benchmark-python-api-1,99.94%,42.2MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.52MiB / 1GiB,2.39%
+2026-11-27T11:05:57-03:00
+tcc-benchmark-python-api-1,100.27%,42.18MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.04%,24.86MiB / 1GiB,2.43%
+2026-11-27T11:06:04-03:00
+tcc-benchmark-python-api-1,99.29%,42.18MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.59MiB / 1GiB,2.40%
+2026-11-27T11:06:10-03:00
+tcc-benchmark-python-api-1,103.72%,51.05MiB / 512MiB,9.97%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.71MiB / 1GiB,2.41%
+2026-11-27T11:06:17-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,48.84%,23.99MiB / 512MiB,4.69%
+tcc-benchmark-postgres-1,3.91%,24.68MiB / 1GiB,2.41%
+2026-11-27T11:06:25-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.75%,24.08MiB / 512MiB,4.70%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:06:32-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,93.34%,24.82MiB / 512MiB,4.85%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:06:38-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.94%,25.11MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,24.86MiB / 1GiB,2.43%
+2026-11-27T11:06:45-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.66%,24.86MiB / 512MiB,4.86%
+tcc-benchmark-postgres-1,0.00%,24.32MiB / 1GiB,2.38%
+2026-11-27T11:06:52-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,99.30%,24.94MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:06:59-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.39%,25.04MiB / 512MiB,4.89%
+tcc-benchmark-postgres-1,0.01%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:07:06-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.52%,25.18MiB / 512MiB,4.92%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:07:13-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,99.24%,25.51MiB / 512MiB,4.98%
+tcc-benchmark-postgres-1,4.03%,22.83MiB / 1GiB,2.23%
+2026-11-27T11:07:20-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.43%,24.89MiB / 512MiB,4.86%
+tcc-benchmark-postgres-1,0.01%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:07:28-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.41%,25.05MiB / 512MiB,4.89%
+tcc-benchmark-postgres-1,3.78%,22.93MiB / 1GiB,2.24%
+2026-11-27T11:07:35-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.35%,25.22MiB / 512MiB,4.93%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:07:42-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.35%,25.72MiB / 512MiB,5.02%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:07:49-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,96.94%,25.25MiB / 512MiB,4.93%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:07:57-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.82%,25.44MiB / 512MiB,4.97%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:08:04-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.00%,25.22MiB / 512MiB,4.93%
+tcc-benchmark-postgres-1,1.37%,22.72MiB / 1GiB,2.22%
+2026-11-27T11:08:11-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.75%,25.25MiB / 512MiB,4.93%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:08:18-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.85%,25.25MiB / 512MiB,4.93%
+tcc-benchmark-postgres-1,3.82%,23.29MiB / 1GiB,2.27%
+2026-11-27T11:08:26-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.52%,25.21MiB / 512MiB,4.92%
+tcc-benchmark-postgres-1,0.00%,22.75MiB / 1GiB,2.22%
+2026-11-27T11:08:33-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.54%,25.24MiB / 512MiB,4.93%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:08:40-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.94%,25.06MiB / 512MiB,4.89%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:08:47-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.80%,25.17MiB / 512MiB,4.92%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:08:54-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,94.42%,25.34MiB / 512MiB,4.95%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:09:02-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.31%,25.5MiB / 512MiB,4.98%
+tcc-benchmark-postgres-1,0.63%,22.92MiB / 1GiB,2.24%
+2026-11-27T11:09:09-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.36%,24.84MiB / 512MiB,4.85%
+tcc-benchmark-postgres-1,3.99%,22.85MiB / 1GiB,2.23%
+2026-11-27T11:09:16-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.47%,25.14MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:09:23-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,29.59%,25.06MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:09:30-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.02%,25.04MiB / 512MiB,4.89%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:09:37-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.24%,25.02MiB / 512MiB,4.89%
+tcc-benchmark-postgres-1,0.00%,22.73MiB / 1GiB,2.22%
+2026-11-27T11:09:43-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.36%,25.36MiB / 512MiB,4.95%
+tcc-benchmark-postgres-1,0.01%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:09:50-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.42%,25.09MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,22.76MiB / 1GiB,2.22%
+2026-11-27T11:09:57-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,104.44%,43.36MiB / 512MiB,8.47%
+tcc-benchmark-postgres-1,0.00%,22.75MiB / 1GiB,2.22%
+2026-11-27T11:10:05-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.80%,25.17MiB / 512MiB,4.92%
+tcc-benchmark-postgres-1,4.14%,22.79MiB / 1GiB,2.23%
+2026-11-27T11:10:12-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.71%,24.87MiB / 512MiB,4.86%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:10:18-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.61%,24.84MiB / 512MiB,4.85%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:10:25-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.85%,25.32MiB / 512MiB,4.94%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:10:33-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.61%,25.15MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:10:40-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.70%,25.07MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,4.24%,22.8MiB / 1GiB,2.23%
+2026-11-27T11:10:47-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.64%,23.38MiB / 512MiB,4.57%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:10:54-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.95%,23.4MiB / 512MiB,4.57%
+tcc-benchmark-postgres-1,0.02%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:11:02-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.90%,23.18MiB / 512MiB,4.53%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:11:09-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.89%,23.69MiB / 512MiB,4.63%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:11:16-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.77%,23.42MiB / 512MiB,4.57%
+tcc-benchmark-postgres-1,0.00%,22.91MiB / 1GiB,2.24%
+2026-11-27T11:11:22-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,84.65%,23.19MiB / 512MiB,4.53%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:11:29-03:00
+tcc-benchmark-python-api-1,0.14%,41.82MiB / 512MiB,8.17%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.41%,24.35MiB / 1GiB,2.38%
+2026-11-27T11:11:37-03:00
+tcc-benchmark-python-api-1,99.85%,41.9MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.39MiB / 1GiB,2.38%
+2026-11-27T11:11:44-03:00
+tcc-benchmark-python-api-1,99.69%,41.89MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.39MiB / 1GiB,2.38%
+2026-11-27T11:11:51-03:00
+tcc-benchmark-python-api-1,100.80%,53.65MiB / 512MiB,10.48%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.45MiB / 1GiB,2.39%
+2026-11-27T11:11:58-03:00
+tcc-benchmark-python-api-1,98.56%,42.32MiB / 512MiB,8.26%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.36MiB / 1GiB,2.38%
+2026-11-27T11:12:06-03:00
+tcc-benchmark-python-api-1,100.09%,41.94MiB / 512MiB,8.19%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.89%,24.53MiB / 1GiB,2.40%
+2026-11-27T11:12:13-03:00
+tcc-benchmark-python-api-1,100.19%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:12:20-03:00
+tcc-benchmark-python-api-1,99.69%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:12:27-03:00
+tcc-benchmark-python-api-1,100.20%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.36MiB / 1GiB,2.38%
+2026-11-27T11:12:34-03:00
+tcc-benchmark-python-api-1,100.16%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.52%,24.65MiB / 1GiB,2.41%
+2026-11-27T11:12:42-03:00
+tcc-benchmark-python-api-1,101.94%,56.18MiB / 512MiB,10.97%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:12:49-03:00
+tcc-benchmark-python-api-1,99.73%,42.26MiB / 512MiB,8.25%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:12:56-03:00
+tcc-benchmark-python-api-1,99.60%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.75%,24.65MiB / 1GiB,2.41%
+2026-11-27T11:13:02-03:00
+tcc-benchmark-python-api-1,99.95%,41.89MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:13:10-03:00
+tcc-benchmark-python-api-1,100.27%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.32MiB / 1GiB,2.38%
+2026-11-27T11:13:17-03:00
+tcc-benchmark-python-api-1,101.11%,53.59MiB / 512MiB,10.47%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.46MiB / 1GiB,2.39%
+2026-11-27T11:13:24-03:00
+tcc-benchmark-python-api-1,101.78%,53.82MiB / 512MiB,10.51%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:13:31-03:00
+tcc-benchmark-python-api-1,100.60%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.08%,24.48MiB / 1GiB,2.39%
+2026-11-27T11:13:38-03:00
+tcc-benchmark-python-api-1,100.20%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.35MiB / 1GiB,2.38%
+2026-11-27T11:13:46-03:00
+tcc-benchmark-python-api-1,100.11%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.3MiB / 1GiB,2.37%
+2026-11-27T11:13:53-03:00
+tcc-benchmark-python-api-1,100.19%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.37MiB / 1GiB,2.38%
+2026-11-27T11:14:00-03:00
+tcc-benchmark-python-api-1,98.88%,55.39MiB / 512MiB,10.82%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.3MiB / 1GiB,2.37%
+2026-11-27T11:14:07-03:00
+tcc-benchmark-python-api-1,100.26%,41.91MiB / 512MiB,8.19%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:14:15-03:00
+tcc-benchmark-python-api-1,100.28%,42.09MiB / 512MiB,8.22%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:14:22-03:00
+tcc-benchmark-python-api-1,100.28%,41.9MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.85%,24.7MiB / 1GiB,2.41%
+2026-11-27T11:14:29-03:00
+tcc-benchmark-python-api-1,99.85%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.02%,24.54MiB / 1GiB,2.40%
+2026-11-27T11:14:35-03:00
+tcc-benchmark-python-api-1,100.23%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:14:42-03:00
+tcc-benchmark-python-api-1,100.11%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.11%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:14:49-03:00
+tcc-benchmark-python-api-1,99.76%,55.89MiB / 512MiB,10.92%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.27MiB / 1GiB,2.37%
+2026-11-27T11:14:55-03:00
+tcc-benchmark-python-api-1,100.22%,42.16MiB / 512MiB,8.23%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:15:02-03:00
+tcc-benchmark-python-api-1,99.86%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.94%,24.44MiB / 1GiB,2.39%
+2026-11-27T11:15:09-03:00
+tcc-benchmark-python-api-1,99.95%,42.14MiB / 512MiB,8.23%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:15:17-03:00
+tcc-benchmark-python-api-1,99.54%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:15:24-03:00
+tcc-benchmark-python-api-1,104.68%,55.05MiB / 512MiB,10.75%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.72MiB / 1GiB,2.41%
+2026-11-27T11:15:31-03:00
+tcc-benchmark-python-api-1,99.27%,42.13MiB / 512MiB,8.23%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:15:38-03:00
+tcc-benchmark-python-api-1,100.21%,42.1MiB / 512MiB,8.22%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.3MiB / 1GiB,2.37%
+2026-11-27T11:15:45-03:00
+tcc-benchmark-python-api-1,100.02%,42.12MiB / 512MiB,8.23%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:15:52-03:00
+tcc-benchmark-python-api-1,99.98%,41.9MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.92%,24.59MiB / 1GiB,2.40%
+2026-11-27T11:15:59-03:00
+tcc-benchmark-python-api-1,99.78%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.37MiB / 1GiB,2.38%
+2026-11-27T11:16:06-03:00
+tcc-benchmark-python-api-1,103.39%,52.57MiB / 512MiB,10.27%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.8MiB / 1GiB,2.42%
+2026-11-27T11:16:13-03:00
+tcc-benchmark-python-api-1,96.35%,42.3MiB / 512MiB,8.26%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:16:21-03:00
+tcc-benchmark-python-api-1,99.94%,41.88MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:16:28-03:00
+tcc-benchmark-python-api-1,100.03%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.85%,24.59MiB / 1GiB,2.40%
+2026-11-27T11:16:35-03:00
+tcc-benchmark-python-api-1,100.02%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:16:42-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,24.77%,23.23MiB / 512MiB,4.54%
+tcc-benchmark-postgres-1,3.73%,24.64MiB / 1GiB,2.41%
+2026-11-27T11:16:50-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.79%,24.11MiB / 512MiB,4.71%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:16:56-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.04%,24.72MiB / 512MiB,4.83%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:17:02-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.82%,24.55MiB / 512MiB,4.80%
+tcc-benchmark-postgres-1,0.01%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:17:09-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.66%,24.62MiB / 512MiB,4.81%
+tcc-benchmark-postgres-1,0.00%,24.3MiB / 1GiB,2.37%
+2026-11-27T11:17:17-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.16%,24.81MiB / 512MiB,4.85%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:17:24-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,95.24%,25.09MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,3.69%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:17:31-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,96.93%,24.99MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:17:38-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.74%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,3.81%,23.38MiB / 1GiB,2.28%
+2026-11-27T11:17:45-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.01%,25.06MiB / 512MiB,4.89%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:17:53-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.69%,25.23MiB / 512MiB,4.93%
+tcc-benchmark-postgres-1,3.81%,22.85MiB / 1GiB,2.23%
+2026-11-27T11:18:00-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,101.82%,42.53MiB / 512MiB,8.31%
+tcc-benchmark-postgres-1,0.00%,22.8MiB / 1GiB,2.23%
+2026-11-27T11:18:07-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,92.15%,25.36MiB / 512MiB,4.95%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:18:13-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.90%,24.88MiB / 512MiB,4.86%
+tcc-benchmark-postgres-1,0.01%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:18:21-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.55%,25.08MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,22.72MiB / 1GiB,2.22%
+2026-11-27T11:18:27-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,99.38%,25.02MiB / 512MiB,4.89%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:18:34-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.00%,25.14MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,3.79%,22.8MiB / 1GiB,2.23%
+2026-11-27T11:18:41-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.32%,25.11MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:18:48-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.88%,30.14MiB / 512MiB,5.89%
+tcc-benchmark-postgres-1,3.80%,22.77MiB / 1GiB,2.22%
+2026-11-27T11:18:56-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.62%,25.15MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:19:03-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.22%,25.14MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:19:10-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.66%,25.32MiB / 512MiB,4.95%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:19:16-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,27.93%,24.91MiB / 512MiB,4.86%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:19:24-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.97%,24.94MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:19:31-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.76%,25.26MiB / 512MiB,4.93%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:19:38-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.83%,24.81MiB / 512MiB,4.85%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:19:45-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.82%,24.96MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,3.96%,22.73MiB / 1GiB,2.22%
+2026-11-27T11:19:52-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,100.94%,38.88MiB / 512MiB,7.59%
+tcc-benchmark-postgres-1,0.00%,22.69MiB / 1GiB,2.22%
+2026-11-27T11:20:00-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.38%,25MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:20:07-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.53%,24.99MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:20:14-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.97%,24.84MiB / 512MiB,4.85%
+tcc-benchmark-postgres-1,3.97%,23.08MiB / 1GiB,2.25%
+2026-11-27T11:20:21-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.46%,24.96MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,22.77MiB / 1GiB,2.22%
+2026-11-27T11:20:29-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.48%,25.23MiB / 512MiB,4.93%
+tcc-benchmark-postgres-1,0.00%,22.77MiB / 1GiB,2.22%
+2026-11-27T11:20:35-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.67%,24.74MiB / 512MiB,4.83%
+tcc-benchmark-postgres-1,4.08%,23.2MiB / 1GiB,2.27%
+2026-11-27T11:20:41-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.42%,25.03MiB / 512MiB,4.89%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:20:48-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.55%,25MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:20:55-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.55%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:21:02-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,93.35%,24.83MiB / 512MiB,4.85%
+tcc-benchmark-postgres-1,0.00%,22.76MiB / 1GiB,2.22%
+2026-11-27T11:21:09-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.40%,24.79MiB / 512MiB,4.84%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:21:15-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.21%,24.99MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,4.08%,23.36MiB / 1GiB,2.28%
+2026-11-27T11:21:21-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.53%,23.21MiB / 512MiB,4.53%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:21:29-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,96.69%,23.61MiB / 512MiB,4.61%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:21:36-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.24%,23.71MiB / 512MiB,4.63%
+tcc-benchmark-postgres-1,3.97%,22.77MiB / 1GiB,2.22%
+2026-11-27T11:21:43-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.92%,23.42MiB / 512MiB,4.57%
+tcc-benchmark-postgres-1,0.00%,22.74MiB / 1GiB,2.22%
+2026-11-27T11:21:49-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,28.43%,23.24MiB / 512MiB,4.54%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:21:57-03:00
+tcc-benchmark-python-api-1,0.29%,41.85MiB / 512MiB,8.17%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.41%,24.45MiB / 1GiB,2.39%
+2026-11-27T11:22:04-03:00
+tcc-benchmark-python-api-1,99.94%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.66%,24.35MiB / 1GiB,2.38%
+2026-11-27T11:22:11-03:00
+tcc-benchmark-python-api-1,100.11%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.83%,24.45MiB / 1GiB,2.39%
+2026-11-27T11:22:17-03:00
+tcc-benchmark-python-api-1,101.08%,53.11MiB / 512MiB,10.37%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.52MiB / 1GiB,2.39%
+2026-11-27T11:22:25-03:00
+tcc-benchmark-python-api-1,102.52%,54.27MiB / 512MiB,10.60%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:22:32-03:00
+tcc-benchmark-python-api-1,99.89%,41.86MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.37%,24.39MiB / 1GiB,2.38%
+2026-11-27T11:22:39-03:00
+tcc-benchmark-python-api-1,100.19%,41.93MiB / 512MiB,8.19%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:22:46-03:00
+tcc-benchmark-python-api-1,100.50%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.93%,24.61MiB / 1GiB,2.40%
+2026-11-27T11:22:53-03:00
+tcc-benchmark-python-api-1,100.28%,41.88MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.43MiB / 1GiB,2.39%
+2026-11-27T11:23:00-03:00
+tcc-benchmark-python-api-1,100.19%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.01%,24.39MiB / 1GiB,2.38%
+2026-11-27T11:23:07-03:00
+tcc-benchmark-python-api-1,99.24%,56.12MiB / 512MiB,10.96%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.82%,24.46MiB / 1GiB,2.39%
+2026-11-27T11:23:14-03:00
+tcc-benchmark-python-api-1,99.49%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:23:21-03:00
+tcc-benchmark-python-api-1,99.99%,41.88MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.92%,25.53MiB / 1GiB,2.49%
+2026-11-27T11:23:29-03:00
+tcc-benchmark-python-api-1,100.37%,41.88MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:23:36-03:00
+tcc-benchmark-python-api-1,100.27%,41.9MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.89%,24.43MiB / 1GiB,2.39%
+2026-11-27T11:23:43-03:00
+tcc-benchmark-python-api-1,104.54%,55.21MiB / 512MiB,10.78%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.43MiB / 1GiB,2.39%
+2026-11-27T11:23:50-03:00
+tcc-benchmark-python-api-1,102.94%,56.11MiB / 512MiB,10.96%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.01%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:23:57-03:00
+tcc-benchmark-python-api-1,100.24%,56.02MiB / 512MiB,10.94%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:24:03-03:00
+tcc-benchmark-python-api-1,100.24%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,1.99%,24.62MiB / 1GiB,2.40%
+2026-11-27T11:24:09-03:00
+tcc-benchmark-python-api-1,100.30%,55.99MiB / 512MiB,10.94%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.32MiB / 1GiB,2.37%
+2026-11-27T11:24:16-03:00
+tcc-benchmark-python-api-1,99.99%,55.72MiB / 512MiB,10.88%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.20%,24.88MiB / 1GiB,2.43%
+2026-11-27T11:24:23-03:00
+tcc-benchmark-python-api-1,100.57%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.32MiB / 1GiB,2.37%
+2026-11-27T11:24:31-03:00
+tcc-benchmark-python-api-1,0.31%,42.6MiB / 512MiB,8.32%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:24:38-03:00
+tcc-benchmark-python-api-1,100.28%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.00%,24.36MiB / 1GiB,2.38%
+2026-11-27T11:24:45-03:00
+tcc-benchmark-python-api-1,103.37%,53.61MiB / 512MiB,10.47%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.54MiB / 1GiB,2.40%
+2026-11-27T11:24:52-03:00
+tcc-benchmark-python-api-1,104.56%,53.74MiB / 512MiB,10.50%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,4.08%,24.89MiB / 1GiB,2.43%
+2026-11-27T11:24:59-03:00
+tcc-benchmark-python-api-1,98.57%,42.36MiB / 512MiB,8.27%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.33MiB / 1GiB,2.38%
+2026-11-27T11:25:06-03:00
+tcc-benchmark-python-api-1,99.95%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.27MiB / 1GiB,2.37%
+2026-11-27T11:25:13-03:00
+tcc-benchmark-python-api-1,99.49%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.49MiB / 1GiB,2.39%
+2026-11-27T11:25:20-03:00
+tcc-benchmark-python-api-1,99.94%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.45MiB / 1GiB,2.39%
+2026-11-27T11:25:27-03:00
+tcc-benchmark-python-api-1,100.35%,42.15MiB / 512MiB,8.23%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.35MiB / 1GiB,2.38%
+2026-11-27T11:25:34-03:00
+tcc-benchmark-python-api-1,100.28%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.54MiB / 1GiB,2.40%
+2026-11-27T11:25:41-03:00
+tcc-benchmark-python-api-1,100.41%,53.74MiB / 512MiB,10.50%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.37MiB / 1GiB,2.38%
+2026-11-27T11:25:48-03:00
+tcc-benchmark-python-api-1,99.39%,42.14MiB / 512MiB,8.23%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.90%,24.62MiB / 1GiB,2.40%
+2026-11-27T11:25:56-03:00
+tcc-benchmark-python-api-1,100.24%,42.14MiB / 512MiB,8.23%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:26:02-03:00
+tcc-benchmark-python-api-1,100.35%,42.17MiB / 512MiB,8.24%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.01%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:26:09-03:00
+tcc-benchmark-python-api-1,100.51%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.76%,24.48MiB / 1GiB,2.39%
+2026-11-27T11:26:16-03:00
+tcc-benchmark-python-api-1,100.12%,41.91MiB / 512MiB,8.19%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.35MiB / 1GiB,2.38%
+2026-11-27T11:26:23-03:00
+tcc-benchmark-python-api-1,100.19%,41.87MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,3.91%,25.18MiB / 1GiB,2.46%
+2026-11-27T11:26:31-03:00
+tcc-benchmark-python-api-1,101.69%,55.77MiB / 512MiB,10.89%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.66MiB / 1GiB,2.41%
+2026-11-27T11:26:38-03:00
+tcc-benchmark-python-api-1,100.12%,42.11MiB / 512MiB,8.22%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:26:45-03:00
+tcc-benchmark-python-api-1,99.97%,42.16MiB / 512MiB,8.23%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.41MiB / 1GiB,2.38%
+2026-11-27T11:26:51-03:00
+tcc-benchmark-python-api-1,100.42%,41.91MiB / 512MiB,8.19%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:26:59-03:00
+tcc-benchmark-python-api-1,99.61%,41.88MiB / 512MiB,8.18%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.54MiB / 1GiB,2.40%
+2026-11-27T11:27:06-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:27:13-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,96.20%,24.27MiB / 512MiB,4.74%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:27:20-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.35%,25.09MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:27:27-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.83%,24.78MiB / 512MiB,4.84%
+tcc-benchmark-postgres-1,0.00%,24.28MiB / 1GiB,2.37%
+2026-11-27T11:27:35-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.67%,25.17MiB / 512MiB,4.92%
+tcc-benchmark-postgres-1,3.90%,24.29MiB / 1GiB,2.37%
+2026-11-27T11:27:42-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.09%,24.69MiB / 512MiB,4.82%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:27:48-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.60%,25.18MiB / 512MiB,4.92%
+tcc-benchmark-postgres-1,3.82%,23.02MiB / 1GiB,2.25%
+2026-11-27T11:27:55-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.79%,25.09MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:28:03-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.49%,25.07MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:28:10-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.80%,25.04MiB / 512MiB,4.89%
+tcc-benchmark-postgres-1,0.00%,22.75MiB / 1GiB,2.22%
+2026-11-27T11:28:17-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.06%,25.12MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:28:24-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.69%,24.86MiB / 512MiB,4.86%
+tcc-benchmark-postgres-1,1.47%,27.12MiB / 1GiB,2.65%
+2026-11-27T11:28:31-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,98.09%,25.08MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,22.81MiB / 1GiB,2.23%
+2026-11-27T11:28:38-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.67%,25.06MiB / 512MiB,4.89%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:28:45-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.44%,25.08MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,3.97%,22.89MiB / 1GiB,2.24%
+2026-11-27T11:28:52-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.63%,25.09MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,22.74MiB / 1GiB,2.22%
+2026-11-27T11:28:59-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,95.09%,24.92MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:29:07-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.44%,24.9MiB / 512MiB,4.86%
+tcc-benchmark-postgres-1,0.01%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:29:14-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.49%,25.11MiB / 512MiB,4.90%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:29:21-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.88%,24.97MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:29:28-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.52%,25.12MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:29:36-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,97.39%,24.94MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,3.73%,22.77MiB / 1GiB,2.22%
+2026-11-27T11:29:43-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.93MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:29:50-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.01%,24.97MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:29:57-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.13MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,0.01%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:30:04-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.37MiB / 512MiB,4.96%
+tcc-benchmark-postgres-1,3.85%,23.29MiB / 1GiB,2.27%
+2026-11-27T11:30:12-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.97MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,22.83MiB / 1GiB,2.23%
+2026-11-27T11:30:19-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.10%,25.58MiB / 512MiB,5.00%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:30:26-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.98MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,3.82%,22.93MiB / 1GiB,2.24%
+2026-11-27T11:30:32-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.97MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,23.03MiB / 1GiB,2.25%
+2026-11-27T11:30:40-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:30:47-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.01%,24.97MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,22.98MiB / 1GiB,2.24%
+2026-11-27T11:30:54-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,22.28%,25.94MiB / 512MiB,5.07%
+tcc-benchmark-postgres-1,0.00%,23.23MiB / 1GiB,2.27%
+2026-11-27T11:31:01-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.96MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,9.28%,23.38MiB / 1GiB,2.28%
+2026-11-27T11:31:08-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.94MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.98MiB / 1GiB,2.24%
+2026-11-27T11:31:16-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.01%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:31:23-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.96MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,23.53MiB / 1GiB,2.30%
+2026-11-27T11:31:30-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.15MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,0.01%,22.85MiB / 1GiB,2.23%
+2026-11-27T11:31:36-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.18MiB / 512MiB,4.92%
+tcc-benchmark-postgres-1,3.95%,22.73MiB / 1GiB,2.22%
+2026-11-27T11:31:44-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.01%,25.14MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:31:51-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,18.12%,25.79MiB / 512MiB,5.04%
+tcc-benchmark-postgres-1,0.01%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:31:58-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.01%,25.65MiB / 512MiB,5.01%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:32:04-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.71MiB / 512MiB,5.02%
+tcc-benchmark-postgres-1,0.00%,22.77MiB / 1GiB,2.22%
+2026-11-27T11:32:11-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,3.75%,24.02MiB / 1GiB,2.35%
+2026-11-27T11:32:18-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.02%,25.39MiB / 512MiB,4.96%
+tcc-benchmark-postgres-1,0.00%,22.7MiB / 1GiB,2.22%
+2026-11-27T11:32:25-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.56MiB / 512MiB,4.99%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:32:32-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,11.14%,41.18MiB / 512MiB,8.04%
+tcc-benchmark-postgres-1,3.69%,22.91MiB / 1GiB,2.24%
+2026-11-27T11:32:39-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.6MiB / 512MiB,5.00%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:32:47-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.37MiB / 512MiB,4.96%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:32:53-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,5.50%,35.48MiB / 512MiB,6.93%
+tcc-benchmark-postgres-1,2.13%,22.89MiB / 1GiB,2.24%
+2026-11-27T11:33:00-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,9.80%,25.77MiB / 512MiB,5.03%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:33:06-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.38MiB / 512MiB,4.96%
+tcc-benchmark-postgres-1,0.00%,22.75MiB / 1GiB,2.22%
+2026-11-27T11:33:12-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.85MiB / 1GiB,2.23%
+2026-11-27T11:33:20-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,2.95%,27.73MiB / 512MiB,5.42%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:33:26-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.41MiB / 512MiB,4.96%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:33:33-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,3.64%,23.07MiB / 1GiB,2.25%
+2026-11-27T11:33:40-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,16.11%,25.64MiB / 512MiB,5.01%
+tcc-benchmark-postgres-1,0.00%,23.06MiB / 1GiB,2.25%
+2026-11-27T11:33:48-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,3.71%,23.97MiB / 1GiB,2.34%
+2026-11-27T11:33:55-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,22.92MiB / 1GiB,2.24%
+2026-11-27T11:34:01-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:34:08-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.94MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,3.63%,23.32MiB / 1GiB,2.28%
+2026-11-27T11:34:14-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.96MiB / 1GiB,2.24%
+2026-11-27T11:34:22-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,17.48%,25.4MiB / 512MiB,4.96%
+tcc-benchmark-postgres-1,0.00%,22.8MiB / 1GiB,2.23%
+2026-11-27T11:34:29-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.98MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,23.14MiB / 1GiB,2.26%
+2026-11-27T11:34:36-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.93MiB / 1GiB,2.24%
+2026-11-27T11:34:43-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,16.72%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.01%,23MiB / 1GiB,2.25%
+2026-11-27T11:34:50-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.97MiB / 512MiB,4.88%
+tcc-benchmark-postgres-1,0.00%,23MiB / 1GiB,2.25%
+2026-11-27T11:34:58-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,17.93%,25.36MiB / 512MiB,4.95%
+tcc-benchmark-postgres-1,0.00%,23.11MiB / 1GiB,2.26%
+2026-11-27T11:35:05-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.16MiB / 512MiB,4.91%
+tcc-benchmark-postgres-1,0.60%,23.04MiB / 1GiB,2.25%
+2026-11-27T11:35:12-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.46MiB / 512MiB,4.97%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:35:18-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,16.69%,25.65MiB / 512MiB,5.01%
+tcc-benchmark-postgres-1,3.59%,23.63MiB / 1GiB,2.31%
+2026-11-27T11:35:25-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.3MiB / 512MiB,4.94%
+tcc-benchmark-postgres-1,0.00%,22.97MiB / 1GiB,2.24%
+2026-11-27T11:35:33-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.95MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:35:40-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,20.25%,25.45MiB / 512MiB,4.97%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:35:46-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.01%,25.5MiB / 512MiB,4.98%
+tcc-benchmark-postgres-1,0.00%,22.73MiB / 1GiB,2.22%
+2026-11-27T11:35:53-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,24.96MiB / 512MiB,4.87%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:36:01-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.75MiB / 512MiB,5.03%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%
+2026-11-27T11:36:08-03:00
+tcc-benchmark-python-api-1,0.00%,0B / 0B,0.00%
+tcc-benchmark-node-api-1,0.00%,25.26MiB / 512MiB,4.93%
+tcc-benchmark-postgres-1,0.00%,22.71MiB / 1GiB,2.22%

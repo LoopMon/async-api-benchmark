@@ -1,0 +1,134 @@
+name: tcc-benchmark
+
+services:
+  postgres:
+    image: postgres:18.7-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-benchmark}
+      POSTGRES_USER: ${POSTGRES_USER:-benchmark}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-benchmark}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql
+      - ./database/migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    cpus: 2.0
+    mem_limit: 1g
+
+  python-api:
+    build:
+      context: .
+      dockerfile: apps/python-api/Dockerfile
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://benchmark:benchmark@postgres:5432/benchmark}
+      DB_POOL_SIZE: ${DB_POOL_SIZE:-10}
+      SUMMARY_QUERY_PATH: /app/sql/customer_order_summary.sql
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    cpus: 1.0
+    mem_limit: 512m
+
+  node-api:
+    build:
+      context: .
+      dockerfile: apps/node-api/Dockerfile
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://benchmark:benchmark@postgres:5432/benchmark}
+      DB_POOL_SIZE: ${DB_POOL_SIZE:-10}
+      SUMMARY_QUERY_PATH: /app/sql/customer_order_summary.sql
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    cpus: 1.0
+    mem_limit: 512m
+
+  k6:
+    image: grafana/k6:2.3.0
+    profiles: ["test"]
+    environment:
+      PYTHON_API_URL: http://python-api:8000
+      NODE_API_URL: http://node-api:3000
+    volumes:
+      - ./load-tests/k6:/scripts:ro
+      - ./results:/results
+    command: ["run", "/scripts/smoke.js"]
+    depends_on:
+      python-api:
+        condition: service_healthy
+      node-api:
+        condition: service_healthy
+
+  k6-io-smoke:
+    image: grafana/k6:2.3.0
+    profiles: ["test"]
+    environment:
+      PYTHON_API_URL: http://python-api:8000
+      NODE_API_URL: http://node-api:3000
+    volumes:
+      - ./load-tests/k6:/scripts:ro
+      - ./results:/results
+    command: ["run", "/scripts/io-smoke.js"]
+    depends_on:
+      python-api:
+        condition: service_healthy
+      node-api:
+        condition: service_healthy
+
+  k6-io-baseline:
+    image: grafana/k6:2.3.0
+    profiles: ["test"]
+    environment:
+      TARGET_URL: ${TARGET_URL:-http://python-api:8000}
+    volumes:
+      - ./load-tests/k6:/scripts:ro
+      - ./results:/results
+    command: ["run", "/scripts/io-baseline.js"]
+    depends_on:
+      python-api:
+        condition: service_healthy
+      node-api:
+        condition: service_healthy
+
+  seed:
+    image: postgres:18.7-alpine
+    profiles: ["seed"]
+    environment:
+      PGHOST: postgres
+      PGPORT: 5432
+      PGDATABASE: ${POSTGRES_DB:-benchmark}
+      PGUSER: ${POSTGRES_USER:-benchmark}
+      PGPASSWORD: ${POSTGRES_PASSWORD:-benchmark}
+      DATASET_CUSTOMERS: ${DATASET_CUSTOMERS:-20000}
+      DATASET_PRODUCTS: ${DATASET_PRODUCTS:-10000}
+      DATASET_ORDERS: ${DATASET_ORDERS:-1000000}
+      DATASET_ITEMS_PER_ORDER: ${DATASET_ITEMS_PER_ORDER:-5}
+    volumes:
+      - ./database/seeds:/seeds:ro
+    command: ["psql", "-v", "ON_ERROR_STOP=1", "-f", "/seeds/001_deterministic_dataset.sql"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres-data:
+

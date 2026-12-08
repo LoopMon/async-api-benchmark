@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+dist/
+coverage/
+results/*.json
+!results/io-pair-*.json
+!results/io-warmup-*.json
+!results/cpu-final-*.json
+!results/cpu-warmup-cpu-final-*.json
+!results/cpu-pilot-*.json
+results/*.csv
+!results/.gitkeep
+
